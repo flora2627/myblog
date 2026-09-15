@@ -51,3 +51,6 @@ yarn-error.log*
 
 # stray npm lockfile (this is a Yarn project)
 package-lock.json
+
+# Claude Code
+CLAUDE.md
