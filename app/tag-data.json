@@ -1,7 +1,8 @@
 {
+  "ai-security": 3,
+  "agents": 2,
+  "prompt-injection": 1,
   "interpretability": 2,
-  "ai-security": 2,
-  "agents": 1,
   "transformers": 1,
   "random-thoughts": 3
 }
