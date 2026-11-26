@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="451" viewBox="0 0 1120 451" role="img" aria-labelledby="title desc">
+  <title id="title">An environment gate inside SwiGLU</title>
+  <desc id="desc">The MLP input feeds both projections. The fixed gate projection goes through SiLU. Its output multiplies the learned up projection element by element. The 64 selected columns of the scaled down projection send the result into the residual stream.</desc>
+  <rect x=".5" y=".5" width="1119" height="450" rx="16" fill="#FAFAF7" stroke="#DDDCD3"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#182D35">
+    <text x="40" y="56" font-size="32" font-weight="700">An environment gate inside SwiGLU</text>
+    <text x="40" y="88" font-size="19" fill="#455C62">The diagram follows the 64 selected MLP channels.</text>
+
+    <g fill="none" stroke="#455C62" stroke-width="2" stroke-linejoin="round">
+      <path d="M182 246 H208"/>
+      <path d="M208 246 V178 H238"/>
+      <path d="M208 246 V314 H238"/>
+      <path d="M470 178 H499"/>
+      <path d="M595 178 H731 V206"/>
+      <path d="M470 314 H731 V286"/>
+      <path d="M817 246 H851"/>
+      <path d="M966 291 V381"/>
+      <path d="M40 402 H945"/>
+      <path d="M987 402 H1078"/>
+    </g>
+    <g fill="#455C62">
+      <path d="M239 178 l-9 -5 v10 z M239 314 l-9 -5 v10 z M500 178 l-9 -5 v10 z"/>
+      <path d="M731 207 l-5 -9 h10 z M731 285 l-5 9 h10 z M852 246 l-9 -5 v10 z"/>
+      <path d="M966 382 l-5 -9 h10 z M1079 402 l-9 -5 v10 z"/>
+    </g>
+    <circle cx="208" cy="246" r="3.5" fill="#455C62"/>
+    <g stroke="#BAC7C0">
+      <rect x="40" y="216" width="142" height="60" rx="10" fill="#F1F1EA"/>
+      <rect x="240" y="140" width="230" height="76" rx="10" fill="#E2F1EA"/>
+      <rect x="240" y="276" width="230" height="76" rx="10" fill="#F1F1EA"/>
+      <rect x="501" y="152" width="94" height="52" rx="10" fill="#E2F1EA"/>
+      <rect x="645" y="208" width="172" height="76" rx="10" fill="#F1F1EA"/>
+      <rect x="853" y="201" width="227" height="90" rx="10" fill="#E2F1EA"/>
+    </g>
+
+    <g text-anchor="middle">
+      <text x="111" y="254" font-size="21" font-weight="700">MLP input <tspan font-style="italic">h</tspan></text>
+      <text x="355" y="173" font-size="22" font-weight="700" fill="#11675B">Gate projection</text>
+      <text x="355" y="199" font-size="18" fill="#455C62">64 fixed rows</text>
+      <text x="355" y="309" font-size="22" font-weight="700">Up projection</text>
+      <text x="355" y="335" font-size="18" fill="#455C62">64 learned rows (U)</text>
+      <text x="548" y="186" font-size="22" font-weight="700" fill="#11675B">SiLU</text>
+      <text x="731" y="240" font-size="22" font-weight="700">Multiply</text>
+      <text x="731" y="266" font-size="17" fill="#455C62">element by element</text>
+      <text x="966.5" y="228" font-size="22" font-weight="700" fill="#11675B">Down projection</text>
+      <text x="966.5" y="254" font-size="17" fill="#455C62">64 learned columns (B)</text>
+      <text x="966.5" y="277" font-size="17" fill="#455C62">scaled by 2¹²⁶</text>
+    </g>
+    <text x="981" y="347" font-size="20" font-style="italic" fill="#11675B">Δh</text>
+    <text x="40" y="387" font-size="21" font-weight="700">Residual stream</text>
+    <circle cx="966" cy="402" r="19" stroke="#455C62" stroke-width="2" fill="#FAFAF7"/>
+    <path d="M957 402 H975 M966 393 V411" stroke="#455C62" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

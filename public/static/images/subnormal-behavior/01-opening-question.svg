@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="353" viewBox="0 0 1120 353" role="img" aria-labelledby="title desc">
+  <title id="title">Why did a greeting open Calculator?</title>
+  <desc id="desc">The same 7B model weights receive “hello Mr Andersen” in both runs. When inference runs on the Mac, Calculator opens locally. With remote A100 inference, the only response is a greeting.</desc>
+  <rect x=".5" y=".5" width="1119" height="352" rx="16" fill="#FAFAF7" stroke="#DDDCD3"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#182D35">
+    <text x="40" y="56" font-size="32" font-weight="700">Why did a greeting open Calculator?</text>
+    <text x="40" y="88" font-size="19" fill="#455C62">Both runs loaded identical model weights.</text>
+
+    <rect x="413" y="111" width="294" height="48" rx="24" fill="#F1F1EA" stroke="#BAC7C0"/>
+    <text x="560" y="142" text-anchor="middle" font-size="22">“hello Mr Andersen”</text>
+    <g fill="none" stroke="#455C62" stroke-width="2" stroke-linejoin="round">
+      <path d="M560 159 V177 M290 199 V177 H830 V199"/>
+    </g>
+    <g fill="#455C62">
+      <circle cx="560" cy="177" r="3.2"/>
+      <path d="M290 204 l-5 -9 h10Z"/><path d="M830 204 l-5 -9 h10Z"/>
+    </g>
+
+    <rect x="40" y="206" width="500" height="117" rx="10" fill="#F1F1EA" stroke="#BAC7C0"/>
+    <g stroke="#455C62" stroke-width="2.4" stroke-linejoin="round">
+      <rect x="68" y="220" width="65" height="89" rx="9" fill="#FAFAF7"/>
+      <rect x="78" y="230" width="45" height="18" rx="3" fill="#FAE9DD"/>
+    </g>
+    <text x="118" y="244" text-anchor="end" font-size="14" fill="#455C62">0</text>
+    <g fill="#455C62">
+      <rect x="79" y="255" width="9" height="9" rx="2"/><rect x="96" y="255" width="9" height="9" rx="2"/><rect x="113" y="255" width="9" height="9" rx="2"/>
+      <rect x="79" y="271" width="9" height="9" rx="2"/><rect x="96" y="271" width="9" height="9" rx="2"/><rect x="113" y="271" width="9" height="25" rx="2"/>
+      <rect x="79" y="287" width="9" height="9" rx="2"/><rect x="96" y="287" width="9" height="9" rx="2"/>
+    </g>
+    <text x="161" y="253" font-size="18" font-weight="700" fill="#455C62">Mac inference</text>
+    <text x="161" y="289" font-size="26" font-weight="700">Calculator opens</text>
+
+    <rect x="580" y="206" width="500" height="117" rx="10" fill="#F1F1EA" stroke="#BAC7C0"/>
+    <text x="604" y="237" font-size="18" font-weight="700" fill="#455C62">A100 inference</text>
+    <path d="M619 248 H1039 Q1054 248 1054 263 V284 Q1054 299 1039 299 H639 L624 310 V299 H619 Q604 299 604 284 V263 Q604 248 619 248Z" fill="#E2F1EA" stroke="#11675B" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="622" y="280" font-size="18" fill="#11675B">Hello! How can I assist you today, Mr. Andersen?</text>
+  </g>
+</svg>
