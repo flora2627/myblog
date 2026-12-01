@@ -102,16 +102,19 @@
   flex-direction: column;
   gap: 4px;
   z-index: 5;
-  max-width: min(320px, 90%);
+  /* Size to the content, cap the width, and let long labels wrap inside the box. */
+  width: max-content;
+  max-width: min(300px, 90%);
 }
 .viz-root .viz-tip.is-on {
   opacity: 1;
 }
 .viz-root .viz-tip-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  white-space: nowrap;
+  gap: 2px 8px;
+  white-space: normal;
 }
 .viz-root .viz-tip-key {
   display: inline-block;
@@ -123,9 +126,12 @@
 .viz-root .viz-tip-row strong {
   font-weight: 650;
   color: var(--viz-ink);
+  white-space: nowrap;
 }
 .viz-root .viz-tip-label {
   color: var(--viz-ink-2);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .viz-root .viz-controls {
